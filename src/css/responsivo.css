@@ -1,0 +1,21 @@
+@media (max-width: 768px){ /*TIPO: ABAIXO DE 768 PIXELS APLIQUE AS NOVAS REGRAS*/
+    .header h1{
+        font-size: 32px;
+    }
+
+    .header .subtitle{
+        font-size: 16px;
+    }
+
+    .card-header{
+        font-size: 16px;
+    }
+
+    .code-grid{
+        flex-direction: column;
+    }
+
+    .code-card{
+        width: 100%;
+    }
+}
